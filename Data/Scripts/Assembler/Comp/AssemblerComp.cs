@@ -401,7 +401,7 @@ namespace BDAM
         public bool AssemblerTryGrind()
         {
             if (Session.logging) Log.WriteLine(Session.modName + assembler.CustomName + " checking for grindable items");
-            for (int i = 1; i < 4; i++)
+            for (int i = 1; i < 6; i++)
                 foreach (var listItem in buildList)
                 {
                     var lComp = listItem.Value;
